@@ -15,8 +15,8 @@ export function LodgingJsonLd() {
       streetAddress: `${site.address.building}, ${site.address.landmarkEn}, ${site.address.street}`,
       addressLocality: site.address.city,
       addressRegion: site.address.state,
+      postalCode: site.address.pincode,
       addressCountry: "IN",
-      // Pincode omitted from structuredPostalCode until 572101 vs 572102 is confirmed by owner
     },
     aggregateRating: {
       "@type": "AggregateRating",

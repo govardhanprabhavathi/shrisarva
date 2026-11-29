@@ -135,14 +135,13 @@ export const site = {
     cityKn: "ತುಮಕೂರು",
     state: "Karnataka",
     stateKn: "ಕರ್ನಾಟಕ",
-    pincode: "572101 / 572102 (to confirm)",
-    pincodeCandidates: ["572101", "572102"],
-    pincodeStatus: "CONFIRM" as ConfirmStatus,
+    pincode: "572102",
+    pincodeStatus: "CONFIRMED" as ConfirmStatus,
     plusCode: "84P9+87 Tumkur",
     formattedEn:
-      "2nd Floor, Hashtag Cafe building, opposite Tumkur University, Siddaganga Badavane, 3rd Cross, BH Road / S S Circle, Tumakuru, Karnataka",
+      "2nd Floor, Hashtag Cafe building, opposite Tumkur University, Siddaganga Badavane, 3rd Cross, BH Road / S S Circle, Tumakuru, Karnataka 572102",
     formattedKn:
-      "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು, ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆ, 3ನೇ ಕ್ರಾಸ್, ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್, ತುಮಕೂರು, ಕರ್ನಾಟಕ",
+      "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು, ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆ, 3ನೇ ಕ್ರಾಸ್, ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್, ತುಮಕೂರು, ಕರ್ನಾಟಕ 572102",
     mapsEmbedUrl:
       "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s13.3357579,77.1181913!6i17!3m1!1sen!5m1!1sen",
     directionsUrl: "https://maps.app.goo.gl/G5FcvbEZGe3HUyxC9",

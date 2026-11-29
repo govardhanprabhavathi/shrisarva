@@ -306,8 +306,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       pageSubtitle:
         "2nd Floor, Hashtag Cafe building, opposite Tumkur University, Siddaganga Badavane, 3rd Cross, BH Road / S S Circle, Tumakuru",
       addressCardTitle: "Address",
-      pincodeNote:
-        "Pincode note: 572101 vs 572102 — owner to confirm exact pincode for Siddaganga Badavane",
+      pincodeNote: "Pincode: 572102",
       hoursCardTitle: "Gate entry & visiting hours",
       hoursConflictNote:
         "PG gate entry is allowed until 10:00 PM; 24-hour entry is not available. Please call ahead to schedule daytime parent visits.",
@@ -505,8 +504,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       pageSubtitle:
         "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು, ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆ, 3ನೇ ಕ್ರಾಸ್, ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್, ತುಮಕೂರು",
       addressCardTitle: "ಪಿಜಿ ವಿಳಾಸ",
-      pincodeNote:
-        "ಪಿನ್‌ಕೋಡ್ ಸೂಚನೆ: 572101 vs 572102 — ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯ ನಿಖರ ಪಿನ್‌ಕೋಡ್ ಖಚಿತಪಡಿಸಬೇಕಿದೆ",
+      pincodeNote: "ಪಿನ್‌ಕೋಡ್: 572102",
       hoursCardTitle: "ಗೇಟ್ ಪ್ರವೇಶ ಮತ್ತು ಭೇಟಿ ಸಮಯ",
       hoursConflictNote:
         "ಪಿಜಿ ಗೇಟ್ ಪ್ರವೇಶ ರಾತ್ರಿ 10:00 ಗಂಟೆಯವರೆಗೆ ಮಾತ್ರ ಲಭ್ಯವಿದೆ; 24 ಗಂಟೆ ಪ್ರವೇಶ ಲಭ್ಯವಿಲ್ಲ. ಹಗಲಿನಲ್ಲಿ ಭೇಟಿ ನೀಡುವ ಮೊದಲು ಕರೆ ಮಾಡಿ.",

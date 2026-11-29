@@ -50,12 +50,8 @@ export function LocationView() {
                   : site.address.formattedEn}
               </p>
               <p className="tabular-nums text-xs font-medium text-[var(--color-primary)]">
-                {t.sections.plusCodeLabel}: {site.address.plusCode}
-              </p>
-              <p
-                className={`border-t border-[var(--color-border)] pt-3 text-xs text-[var(--color-muted)] ${locale === "kn" ? "font-kannada" : ""}`}
-              >
-                {t.locationPage.pincodeNote}
+                {t.locationPage.pincodeNote} · {t.sections.plusCodeLabel}:{" "}
+                {site.address.plusCode}
               </p>
               <div className="pt-1">
                 <a
@@ -104,49 +100,6 @@ export function LocationView() {
                 <Phone className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                 <span>{site.contact.primaryPhoneDisplay}</span>
               </a>
-            </div>
-          </div>
-        </div>
-
-        <div className="card-surface p-6">
-          <div className="grid gap-6 md:grid-cols-2">
-            <div>
-              <h2
-                className={`font-heading text-base font-medium text-[var(--color-primary)] ${locale === "kn" ? "font-kannada" : ""}`}
-              >
-                {t.sections.distancesConfirmedTitle}
-              </h2>
-              <p
-                className={`mt-2 text-sm text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}
-              >
-                {locale === "kn"
-                  ? `${site.distances.confirmed[0].placeKn}: ${site.distances.confirmed[0].distanceKn}`
-                  : `${site.distances.confirmed[0].placeEn}: ${site.distances.confirmed[0].distanceEn}`}
-              </p>
-            </div>
-            <div>
-              <h2
-                className={`font-heading text-base font-medium text-[var(--color-muted)] ${locale === "kn" ? "font-kannada" : ""}`}
-              >
-                {t.sections.distancesTodoTitle}
-              </h2>
-              <dl className="mt-2 divide-y divide-[var(--color-border)] text-sm">
-                {site.distances.todoPlaces.map((place) => (
-                  <div
-                    key={place.placeEn}
-                    className="flex items-center justify-between gap-4 py-1.5"
-                  >
-                    <dt
-                      className={`text-[var(--color-text-secondary)] ${locale === "kn" ? "font-kannada" : ""}`}
-                    >
-                      {locale === "kn" ? place.placeKn : place.placeEn}
-                    </dt>
-                    <dd className="text-xs font-medium text-[var(--color-muted)]">
-                      {place.status}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
             </div>
           </div>
         </div>

@@ -510,40 +510,6 @@ export function HomeView() {
                     </p>
                   </div>
                 </div>
-
-                <div className="border-t border-[var(--color-border)] pt-4 space-y-3">
-                  <div>
-                    <p
-                      className={`text-xs font-medium text-[var(--color-primary)] ${locale === "kn" ? "font-kannada" : ""}`}
-                    >
-                      {t.sections.distancesConfirmedTitle}
-                    </p>
-                    <p
-                      className={`mt-1 text-sm text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}
-                    >
-                      {locale === "kn"
-                        ? site.distances.confirmed[0].placeKn
-                        : site.distances.confirmed[0].placeEn}{" "}
-                      —{" "}
-                      {locale === "kn"
-                        ? site.distances.confirmed[0].distanceKn
-                        : site.distances.confirmed[0].distanceEn}
-                    </p>
-                  </div>
-
-                  <div>
-                    <p
-                      className={`text-xs font-medium text-[var(--color-muted)] ${locale === "kn" ? "font-kannada" : ""}`}
-                    >
-                      {t.sections.distancesTodoTitle}
-                    </p>
-                    <p
-                      className={`mt-1 text-xs leading-relaxed text-[var(--color-muted)] ${locale === "kn" ? "font-kannada" : ""}`}
-                    >
-                      {t.sections.distancesTodoHint}
-                    </p>
-                  </div>
-                </div>
               </div>
 
               <div className="mt-5 flex flex-wrap gap-3">

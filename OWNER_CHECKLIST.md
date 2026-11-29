@@ -4,7 +4,7 @@ All business data is centralized in [`lib/site.ts`](lib/site.ts). Nothing has be
 
 ## Confirmed by Owner
 
-- **Locality**: Siddaganga Badavane, Tumakuru (opposite Tumkur University, 2nd Floor Hashtag Cafe building, BH Road / S S Circle)
+- **Locality & Pincode**: Siddaganga Badavane, Tumakuru — **572102** (opposite Tumkur University, 2nd Floor Hashtag Cafe building, BH Road / S S Circle)
 - **Gate Closing & Entry**: Gate entry allowed until **10:00 PM**; **24-hour entry is not available**
 - **Monthly Rent & Deposit**:
   - Triple sharing: **₹5,000 – ₹8,000 / month**
@@ -18,12 +18,10 @@ All business data is centralized in [`lib/site.ts`](lib/site.ts). Nothing has be
 
 ## Remaining Items to `CONFIRM`
 
-1. **Pincode (`572101` vs `572102`)**
-   - Confirm the exact pincode for Siddaganga Badavane, update `site.address.pincode` in `lib/site.ts`, and add `postalCode` to `LodgingJsonLd` in `components/LodgingJsonLd.tsx`.
-2. **WhatsApp & Secondary Phone Numbers**
+1. **WhatsApp & Secondary Phone Numbers**
    - Confirm whether `08460204891` supports WhatsApp, or replace `whatsappNumberE164` with the owner's direct WhatsApp mobile.
    - Verify the two partly legible numbers from the promo video thumbnail: `8747870399` and `9743267887`.
-3. **Individual Review Star Ratings**
+2. **Individual Review Star Ratings**
    - All 6 Google testimonials currently display 5 stars where individual star counts were not visible in source screenshots (`ratingConfirmed: false`).
 
 ## Remaining Items marked `TODO`
