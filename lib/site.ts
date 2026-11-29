@@ -145,13 +145,12 @@ export const site = {
     formattedKn:
       "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು, 3ನೇ ಕ್ರಾಸ್, ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್, ಅಶೋಕ ನಗರ, ತುಮಕೂರು, ಕರ್ನಾಟಕ",
     mapsEmbedUrl:
-      "https://www.openstreetmap.org/export/embed.html?bbox=77.1115%2C13.3305%2C77.1245%2C13.3415&layer=mapnik",
-    directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=84P9%2B87+Tumkur+Karnataka",
+      "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s13.3357579,77.1181913!6i17!3m1!1sen!5m1!1sen",
+    directionsUrl: "https://maps.app.goo.gl/G5FcvbEZGe3HUyxC9",
     geo: {
-      latitude: null as number | null,
-      longitude: null as number | null,
-      status: "TODO" as ConfirmStatus,
+      latitude: 13.3357579 as number | null,
+      longitude: 77.1181913 as number | null,
+      status: "CONFIRMED" as ConfirmStatus,
     },
   },
 
@@ -221,9 +220,8 @@ export const site = {
     googleReviews: 34,
     justdialRatings: 12,
     totalCount: 46,
-    googleReviewsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Shri+Sarva+Ladies+PG+Tumkur",
-    googleReviewsUrlStatus: "CONFIRM" as ConfirmStatus,
+    googleReviewsUrl: "https://maps.app.goo.gl/G5FcvbEZGe3HUyxC9",
+    googleReviewsUrlStatus: "CONFIRMED" as ConfirmStatus,
   },
 
   amenities: [

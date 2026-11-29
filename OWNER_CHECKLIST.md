@@ -16,8 +16,8 @@ All business data is centralized in [`lib/site.ts`](lib/site.ts). Nothing has be
 4. **Rent, Sharing Types & Deposit (`₹6,000/month`)**
    - Confirm which room type starts at `₹6,000/month` (e.g., 3-sharing / 4-sharing, non-AC vs AC).
    - Confirm tariffs for Single, 2-sharing, 3-sharing, security deposit amount, and whether food is included in the monthly rent.
-5. **Direct Google Reviews URL**
-   - Currently links to Google Maps search for `Shri Sarva Ladies PG Tumkur`. Replace `site.rating.googleReviewsUrl` with the exact Google Business Profile review link.
+5. **Google Maps Listing & Coordinates** *(Confirmed via `https://maps.app.goo.gl/G5FcvbEZGe3HUyxC9`)*
+   - Exact coordinates (`13.3357579, 77.1181913`) and Google Maps listing link are populated in `lib/site.ts`.
 6. **Individual Review Star Ratings**
    - All 6 Google testimonials currently display 5★ where individual star ratings were not visible in source screenshots (`ratingConfirmed: false`).
 
