@@ -197,24 +197,24 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ctaWhatsapp: "WhatsApp Enquiry",
       ctaVisit: "Book a Visit",
       ratingSummary: "4.9 / 5 across 34 Google and 12 Justdial reviews",
-      hoursBanner: "Call to confirm visiting hours",
-      landmarkPill: "2nd Floor, Hashtag Cafe Building, BH Road / S S Circle",
+      hoursBanner: "Gate entry until 10:00 PM",
+      landmarkPill: "2nd Floor, Hashtag Cafe Building, Siddaganga Badavane",
       buildingNote:
-        "Calm, parent-trusted stay for students and working women in Ashok Nagar, Tumkur",
+        "Calm, parent-trusted stay for students and working women in Siddaganga Badavane, Tumakuru",
       dossierTitle: "Residence overview",
       dossierFloorLabel: "Building",
       dossierFloorValue: "2nd Floor, Hashtag Cafe bldg",
-      dossierRentLabel: "Starting rent",
-      dossierRentValue: "From ₹6,000 / month",
-      dossierSecurityLabel: "Security",
-      dossierSecurityValue: "24×7 CCTV · Attached baths",
+      dossierRentLabel: "Monthly rent",
+      dossierRentValue: "₹5,000 – ₹12,000",
+      dossierSecurityLabel: "Gate timing",
+      dossierSecurityValue: "Until 10:00 PM · 24×7 CCTV",
       dossierPlusCodeLabel: "Plus Code",
     },
     trustStrip: {
       ratingTitle: "4.9 / 5 rating",
       ratingSub: "34 Google & 12 Justdial reviews",
       cctvTitle: "24×7 CCTV",
-      cctvSub: "Women's hostel monitoring",
+      cctvSub: "10:00 PM gate closing",
       acTitle: "AC rooms",
       acSub: "Clean and spacious",
       waterTitle: "24-hr hot water",
@@ -227,14 +227,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "Each facility below is verified directly from the PG's Kannada promo poster",
       amenitiesCta: "All amenities & safety",
       roomsEyebrow: "Rooms & monthly rent",
-      roomsTitle: "Monthly stay starting from ₹6,000",
+      roomsTitle: "Monthly stay from ₹5,000 to ₹12,000",
       roomsSubtitle:
-        "Only confirmed pricing is listed here. Call management for bed availability, sharing types, and deposit terms.",
+        "Single, double, and triple sharing options with ₹2,000 security deposit and food/mess facility available.",
       roomsCta: "Room details & rules",
-      galleryEyebrow: "Property preview",
-      galleryTitle: "Building guide and room photo slots",
+      galleryEyebrow: "Property gallery",
+      galleryTitle: "Inside Shri Sarva Ladies PG",
       gallerySubtitle:
-        "Located in the terracotta and blue-glass building above Hashtag Cafe. Real room photos are pending from the owner; no stock room photos are used.",
+        "Real photographs of our building exterior, furnished sharing rooms, and washing machine utility area.",
       galleryCta: "Open full gallery",
       reviewsEyebrow: "Student & parent feedback",
       reviewsTitle: "Homely atmosphere, safety, and tasty food",
@@ -244,9 +244,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       reviewsGoogleLink: "Read all reviews on Google",
       reviewsAllPageLink: "All testimonials",
       locationEyebrow: "University location",
-      locationTitle: "Opposite Tumkur University on BH Road",
+      locationTitle: "Opposite Tumkur University in Siddaganga Badavane",
       locationSubtitle:
-        "Direct access to public transport near S S Circle and Ashok Nagar",
+        "Direct access to public transport near BH Road and S S Circle, Tumakuru",
       directionsBtn: "Get Directions",
       plusCodeLabel: "Plus Code",
       distancesConfirmedTitle: "Confirmed landmark",
@@ -256,24 +256,24 @@ export const dictionaries: Record<Locale, Dictionary> = {
       faqEyebrow: "Common questions",
       faqTitle: "Clear answers for students and parents",
       faqSubtitle:
-        "Policies not yet published — such as meal timings, curfew, and deposit terms — are noted openly for you to confirm on call",
+        "Confirmed rent tiers, ₹2,000 deposit, food/mess availability, and 10:00 PM gate closing policy",
       finalCtaTitle: "Planning a stay near Tumkur University?",
       finalCtaSubtitle:
-        "Speak directly with Shri Sarva Ladies PG management to check bed availability, food details, and visiting hours",
+        "Speak directly with Shri Sarva Ladies PG management for bed availability and the weekly food menu",
     },
     rooms: {
       pageTitle: "Rooms & Monthly Rent",
       pageSubtitle:
-        "Starting from ₹6,000/month for women students and working professionals opposite Tumkur University",
-      startingBadge: "Starting tariff",
-      confirmBannerTitle: "Details to confirm before booking",
-      foodSectionTitle: "Food & dining",
-      rulesSectionTitle: "House rules & policies",
+        "Single, double, and triple sharing rooms in Siddaganga Badavane, opposite Tumkur University, with ₹2,000 security deposit",
+      startingBadge: "Confirmed tariff",
+      confirmBannerTitle: "Rent, deposit & meals summary",
+      foodSectionTitle: "Food & mess facility",
+      rulesSectionTitle: "Entry & house rules",
       rulesVisitorLabel: "Visitor policy",
-      rulesCurfewLabel: "Gate / curfew timings",
+      rulesCurfewLabel: "Gate closing time",
       rulesNoticeLabel: "Notice period",
-      rulesDepositLabel: "Security deposit & refund",
-      todoCallNote: "Call 08460 204891 to confirm",
+      rulesDepositLabel: "Security deposit",
+      todoCallNote: "Call 08460 204891 for weekly menu & bed availability",
       enquireBtn: "Enquire for availability",
     },
     amenitiesPage: {
@@ -282,19 +282,18 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "Verified facilities from the PG's promo poster, built around comfort, hygiene, and parent peace of mind",
       safetyFocusTitle: "Built for safety and homely comfort",
       safetyFocusBody:
-        "Shri Sarva is strictly a women's PG and girls' hostel. With 24×7 CCTV monitoring, attached bathrooms, 24-hour hot water, and responsive on-site management noted by residents, outstation students settle in with confidence.",
-      foodBannerTitle: "Resident feedback on food",
+        "Shri Sarva is strictly a women's PG and girls' hostel. With 24×7 CCTV monitoring, a 10:00 PM gate closing time (no 24-hour entry), attached bathrooms, 24-hour hot water, and supportive management, students settle in with confidence.",
+      foodBannerTitle: "Food & mess facility available",
       foodBannerBody:
-        "While the daily menu and meal timings are not yet published, food taste and satisfaction are among the most frequently praised points in Google reviews.",
+        "Yes, food/mess facility is available and praised as tasty in Google reviews. Call or message on WhatsApp and management will share the weekly menu separately.",
     },
     galleryPage: {
       pageTitle: "Photo Gallery",
-      pageSubtitle:
-        "Select any card to inspect it in the lightbox viewer",
+      pageSubtitle: "Select any card to inspect it in the lightbox viewer",
       filterAll: "All",
       filterExterior: "Building & location",
       filterRooms: "Rooms & bath",
-      filterCommon: "Dining & utility",
+      filterCommon: "Mess & utility",
       placeholderNotice:
         "Transparency note: Real interior room photos are pending from the owner. Rather than using misleading stock photos, architectural guides indicate what each photo slot represents.",
       openLightbox: "View larger",
@@ -305,13 +304,13 @@ export const dictionaries: Record<Locale, Dictionary> = {
     locationPage: {
       pageTitle: "Location & Landmarks",
       pageSubtitle:
-        "2nd Floor, Hashtag Cafe building, opposite Tumkur University, 3rd Cross, BH Road / S S Circle, Ashok Nagar, Tumkur",
+        "2nd Floor, Hashtag Cafe building, opposite Tumkur University, Siddaganga Badavane, 3rd Cross, BH Road / S S Circle, Tumakuru",
       addressCardTitle: "Address",
       pincodeNote:
-        "Pincode note: 572101 (Justdial) vs 572102 (Google) — owner to confirm exact pincode",
-      hoursCardTitle: "Visiting & open hours",
+        "Pincode note: 572101 vs 572102 — owner to confirm exact pincode for Siddaganga Badavane",
+      hoursCardTitle: "Gate entry & visiting hours",
       hoursConflictNote:
-        "Online listings conflict (Open 24 hrs on Justdial vs closes 10 PM on Google). Call before arriving to confirm visiting hours.",
+        "PG gate entry is allowed until 10:00 PM; 24-hour entry is not available. Please call ahead to schedule daytime parent visits.",
     },
     reviewsPage: {
       pageTitle: "Guest Reviews & Ratings",
@@ -325,7 +324,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     contact: {
       pageTitle: "Contact & Book a Visit",
       pageSubtitle:
-        "Send a visit request or message on WhatsApp. Parents and students can call directly to clarify room, food, and safety questions.",
+        "Send a visit request or message on WhatsApp to check room availability or request the weekly food menu.",
       formTitle: "Book a visit or room enquiry",
       formSubtitle:
         "Submitting records your enquiry and opens a prefilled WhatsApp message link",
@@ -335,13 +334,13 @@ export const dictionaries: Record<Locale, Dictionary> = {
       phonePlaceholder: "10-digit mobile number",
       sharingLabel: "Preferred sharing type",
       sharingOptions: {
-        ask: "Share options and rent",
-        single: "Single room (if available)",
-        double: "2-sharing",
-        triple: "3-sharing / multi-sharing",
+        ask: "Share options and current availability",
+        single: "Single sharing (₹9,000 – ₹12,000)",
+        double: "Double sharing (₹6,000 – ₹10,000)",
+        triple: "Triple sharing (₹5,000 – ₹8,000)",
       },
       moveInLabel: "Expected move-in date",
-      messageLabel: "Questions (food, deposit, timings)",
+      messageLabel: "Questions (weekly menu, AC option, visiting time)",
       messagePlaceholder:
         "Mention if you are a Tumkur University student or working professional",
       submitBtn: "Submit enquiry",
@@ -349,7 +348,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       whatsappDirectBtn: "Message on WhatsApp",
       successTitle: "Enquiry received",
       successBody:
-        "For the fastest reply on current bed availability and visiting hours, send this message via WhatsApp or call 08460 204891.",
+        "For the fastest reply on current bed availability and the weekly menu, send this message via WhatsApp or call 08460 204891.",
       sendViaWhatsappBtn: "Send via WhatsApp",
       errorFallback:
         "Could not submit right now. Please call 08460 204891 or message directly on WhatsApp.",
@@ -358,20 +357,20 @@ export const dictionaries: Record<Locale, Dictionary> = {
       secondaryPhoneLabel: "Alternate numbers (to confirm)",
       secondaryConfirmNote:
         "Partly legible on promo video thumbnail — confirm availability with management",
-      hoursLabel: "Visiting hours",
+      hoursLabel: "Gate entry",
     },
     badges: {
       confirm: "To confirm",
-      todo: "Pending",
+      todo: "Menu on request",
       placeholder: "Architectural guide",
     },
     footer: {
       about:
-        "Women's PG and girls' hostel established in 2024, opposite Tumkur University on BH Road / S S Circle, Ashok Nagar, Tumkur.",
+        "Women's PG and girls' hostel established in 2024 in Siddaganga Badavane, opposite Tumkur University on BH Road / S S Circle, Tumakuru.",
       quickLinks: "Pages",
       contactTitle: "Address & phone",
-      visitingHoursLabel: "Visiting hours:",
-      rights: "Shri Sarva Ladies PG, Tumkur",
+      visitingHoursLabel: "Gate entry:",
+      rights: "Shri Sarva Ladies PG, Tumakuru",
       parentNote: "Exclusively for women students and working women",
     },
   },
@@ -397,24 +396,24 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ctaWhatsapp: "ವಾಟ್ಸಾಪ್ ವಿಚಾರಣೆ",
       ctaVisit: "ಭೇಟಿ ಕಾಯ್ದಿರಿಸಿ",
       ratingSummary: "Google (34) ಮತ್ತು Justdial (12) ವಿಮರ್ಶೆಗಳಲ್ಲಿ 4.9 / 5 ರೇಟಿಂಗ್",
-      hoursBanner: "ಭೇಟಿ ಸಮಯವನ್ನು ಖಚಿತಪಡಿಸಲು ಕರೆ ಮಾಡಿ",
-      landmarkPill: "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್",
+      hoursBanner: "ರಾತ್ರಿ 10:00 ಗಂಟೆಯವರೆಗೆ ಪ್ರವೇಶ",
+      landmarkPill: "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆ",
       buildingNote:
-        "ತುಮಕೂರಿನ ಅಶೋಕ ನಗರದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ಸುರಕ್ಷಿತ ಹಾಗೂ ವಿಶ್ವಾಸಾರ್ಹ ವಸತಿ",
+        "ತುಮಕೂರಿನ ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ಸುರಕ್ಷಿತ ಹಾಗೂ ವಿಶ್ವಾಸಾರ್ಹ ವಸತಿ",
       dossierTitle: "ವಸತಿ ವಿವರ",
       dossierFloorLabel: "ಕಟ್ಟಡ",
-      dossierFloorValue: "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಮೇಲೆ (ಟೆರಾಕೋಟಾ ಮತ್ತು ನೀಲಿ ಗಾಜು)",
-      dossierRentLabel: "ಆರಂಭಿಕ ಬಾಡಿಗೆ",
-      dossierRentValue: "ತಿಂಗಳಿಗೆ ₹6,000 ರಿಂದ",
-      dossierSecurityLabel: "ಸುರಕ್ಷತೆ",
-      dossierSecurityValue: "24×7 ಸಿಸಿಟಿವಿ · ಅಟ್ಯಾಚ್ಡ್ ಬಾತ್‌ರೂಮ್",
+      dossierFloorValue: "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ",
+      dossierRentLabel: "ತಿಂಗಳ ಬಾಡಿಗೆ",
+      dossierRentValue: "₹5,000 – ₹12,000",
+      dossierSecurityLabel: "ಗೇಟ್ ಸಮಯ",
+      dossierSecurityValue: "ರಾತ್ರಿ 10:00 ರವರೆಗೆ · ಸಿಸಿಟಿವಿ",
       dossierPlusCodeLabel: "ಪ್ಲಸ್ ಕೋಡ್",
     },
     trustStrip: {
       ratingTitle: "4.9 / 5 ರೇಟಿಂಗ್",
       ratingSub: "34 Google ಮತ್ತು 12 Justdial ವಿಮರ್ಶೆಗಳು",
       cctvTitle: "24×7 ಸಿಸಿಟಿವಿ",
-      cctvSub: "ಮಹಿಳೆಯರ ಸುರಕ್ಷತೆಗೆ ಆದ್ಯತೆ",
+      cctvSub: "ರಾತ್ರಿ 10:00 ಗೇಟ್ ನಿಯಮ",
       acTitle: "ಎಸಿ ಕೊಠಡಿಗಳು",
       acSub: "ಸ್ವಚ್ಛ ಮತ್ತು ವಿಶಾಲವಾದ ಕೊಠಡಿಗಳು",
       waterTitle: "24 ಗಂಟೆ ಬಿಸಿ ನೀರು",
@@ -427,14 +426,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "ಕೆಳಗಿನ ಎಲ್ಲಾ ಸೌಲಭ್ಯಗಳನ್ನು ಪಿಜಿಯ ಅಧಿಕೃತ ಕನ್ನಡ ಪ್ರಚಾರ ಪೋಸ್ಟರ್‌ನಿಂದ ದೃಢೀಕರಿಸಲಾಗಿದೆ",
       amenitiesCta: "ಎಲ್ಲಾ ಸೌಲಭ್ಯಗಳನ್ನು ನೋಡಿ",
       roomsEyebrow: "ಕೊಠಡಿಗಳು ಮತ್ತು ಬಾಡಿಗೆ",
-      roomsTitle: "ತಿಂಗಳಿಗೆ ₹6,000 ರಿಂದ ಪ್ರಾರಂಭವಾಗುವ ವಸತಿ",
+      roomsTitle: "ತಿಂಗಳಿಗೆ ₹5,000 ರಿಂದ ₹12,000 ರವರೆಗೆ ವಸತಿ",
       roomsSubtitle:
-        "ಕೇವಲ ದೃಢೀಕೃತ ಬೆಲೆಯನ್ನು ಮಾತ್ರ ತೋರಿಸಲಾಗಿದೆ. ಹಾಸಿಗೆ ಲಭ್ಯತೆ, ಶೇರಿಂಗ್ ಆಯ್ಕೆಗಳು ಮತ್ತು ಠೇವಣಿ ವಿವರಗಳಿಗೆ ಕರೆ ಮಾಡಿ.",
+        "ಸಿಂಗಲ್, ಡಬಲ್ ಮತ್ತು ತ್ರಿಬಲ್ ಶೇರಿಂಗ್ ಆಯ್ಕೆಗಳು, ₹2,000 ಠೇವಣಿ ಮತ್ತು ಊಟ/ಮೆಸ್ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದೆ.",
       roomsCta: "ಕೊಠಡಿ ವಿವರ ಮತ್ತು ನಿಯಮಗಳು",
-      galleryEyebrow: "ಕಟ್ಟಡದ ನೋಟ",
-      galleryTitle: "ಕಟ್ಟಡ ಮತ್ತು ಗ್ಯಾಲರಿ ಮಾಹಿತಿ",
+      galleryEyebrow: "ಕಟ್ಟಡ ಮತ್ತು ಕೊಠಡಿಗಳ ನೋಟ",
+      galleryTitle: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ ಒಳನೋಟ",
       gallerySubtitle:
-        "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಮೇಲಿನ ಟೆರಾಕೋಟಾ ಮತ್ತು ನೀಲಿ ಗಾಜಿನ ಕಟ್ಟಡದಲ್ಲಿದೆ. ಕೊಠಡಿಯ ನಿಜವಾದ ಫೋಟೋಗಳನ್ನು ಮಾಲೀಕರು ಸೇರಿಸಲಿದ್ದಾರೆ; ನಕಲಿ ಸ್ಟಾಕ್ ಫೋಟೋಗಳನ್ನು ಬಳಸುವುದಿಲ್ಲ.",
+        "ಕಟ್ಟಡದ ಹೊರನೋಟ, ಸುಸಜ್ಜಿತ ಶೇರಿಂಗ್ ಕೊಠಡಿಗಳು ಮತ್ತು ವಾಷಿಂಗ್ ಮಷಿನ್ ಪ್ರದೇಶದ ನಿಜವಾದ ಫೋಟೋಗಳು.",
       galleryCta: "ಸಂಪೂರ್ಣ ಗ್ಯಾಲರಿ ತೆರೆಯಿರಿ",
       reviewsEyebrow: "ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಪೋಷಕರ ಅಭಿಪ್ರಾಯ",
       reviewsTitle: "ಮನೆಯಂತಹ ವಾತಾವರಣ, ಸುರಕ್ಷತೆ ಮತ್ತು ರುಚಿಕರ ಊಟ",
@@ -444,9 +443,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       reviewsGoogleLink: "Google ನಲ್ಲಿ ಎಲ್ಲಾ ವಿಮರ್ಶೆಗಳನ್ನು ಓದಿ",
       reviewsAllPageLink: "ಎಲ್ಲಾ ವಿಮರ್ಶೆಗಳನ್ನು ನೋಡಿ",
       locationEyebrow: "ಪ್ರಮುಖ ಸ್ಥಳ",
-      locationTitle: "ಬಿ.ಎಚ್. ರೋಡ್‌ನಲ್ಲಿ ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು",
+      locationTitle: "ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು",
       locationSubtitle:
-        "ಎಸ್.ಎಸ್. ಸರ್ಕಲ್ ಮತ್ತು ಅಶೋಕ ನಗರದ ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಗೆ ಹತ್ತಿರ",
+        "ತುಮಕೂರಿನ ಬಿ.ಎಚ್. ರೋಡ್ ಮತ್ತು ಎಸ್.ಎಸ್. ಸರ್ಕಲ್ ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಗೆ ಹತ್ತಿರ",
       directionsBtn: "Google Maps ನಲ್ಲಿ ದಾರಿ ನೋಡಿ",
       plusCodeLabel: "ಪ್ಲಸ್ ಕೋಡ್",
       distancesConfirmedTitle: "ದೃಢೀಕೃತ ಸ್ಥಳ",
@@ -456,24 +455,24 @@ export const dictionaries: Record<Locale, Dictionary> = {
       faqEyebrow: "ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು",
       faqTitle: "ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಪೋಷಕರಿಗೆ ಸ್ಪಷ್ಟ ಮಾಹಿತಿ",
       faqSubtitle:
-        "ಊಟದ ಮೆನು, ಕರ್ಫ್ಯೂ ಅಥವಾ ಠೇವಣಿ ನಿಯಮಗಳನ್ನು ಮಾಲೀಕರಿಂದ ದೃಢೀಕರಿಸಬೇಕಾದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಸೂಚಿಸಲಾಗಿದೆ",
+        "ದೃಢೀಕೃತ ಬಾಡಿಗೆ ದರಗಳು, ₹2,000 ಠೇವಣಿ, ಊಟ/ಮೆಸ್ ಸೌಲಭ್ಯ ಮತ್ತು ರಾತ್ರಿ 10:00 ಗಂಟೆಯ ಗೇಟ್ ನಿಯಮ",
       finalCtaTitle: "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಹತ್ತಿರ ಪಿಜಿ ಹುಡುಕುತ್ತಿದ್ದೀರಾ?",
       finalCtaSubtitle:
-        "ಪ್ರಸ್ತುತ ಕೊಠಡಿ ಲಭ್ಯತೆ, ಊಟದ ವಿವರ ಮತ್ತು ಭೇಟಿ ಸಮಯಕ್ಕಾಗಿ ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ ಆಡಳಿತ ಮಂಡಳಿಯನ್ನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿ",
+        "ಹಾಸಿಗೆ ಲಭ್ಯತೆ ಮತ್ತು ವಾರದ ಊಟದ ಮೆನುಗಾಗಿ ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ ಆಡಳಿತ ಮಂಡಳಿಯನ್ನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿ",
     },
     rooms: {
       pageTitle: "ಕೊಠಡಿಗಳು ಮತ್ತು ತಿಂಗಳ ಬಾಡಿಗೆ",
       pageSubtitle:
-        "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ತಿಂಗಳಿಗೆ ₹6,000 ರಿಂದ ಪ್ರಾರಂಭ",
-      startingBadge: "ಆರಂಭಿಕ ದರ",
-      confirmBannerTitle: "ಬುಕಿಂಗ್ ಮುನ್ನ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಬೇಕಾದ ವಿವರಗಳು",
-      foodSectionTitle: "ಊಟ ಮತ್ತು ಆಹಾರ ವ್ಯವಸ್ಥೆ",
-      rulesSectionTitle: "ಪಿಜಿ ನಿಯಮಗಳು",
+        "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ಸಿಂಗಲ್, ಡಬಲ್ ಮತ್ತು ತ್ರಿಬಲ್ ಶೇರಿಂಗ್ ಕೊಠಡಿಗಳು, ₹2,000 ಭದ್ರತಾ ಠೇವಣಿ",
+      startingBadge: "ದೃಢೀಕೃತ ದರ",
+      confirmBannerTitle: "ಬಾಡಿಗೆ, ಠೇವಣಿ ಮತ್ತು ಊಟದ ಸಾರಾಂಶ",
+      foodSectionTitle: "ಊಟ ಮತ್ತು ಮೆಸ್ ಸೌಲಭ್ಯ",
+      rulesSectionTitle: "ಪ್ರವೇಶ ಮತ್ತು ಪಿಜಿ ನಿಯಮಗಳು",
       rulesVisitorLabel: "ಸಂದರ್ಶಕರ ನಿಯಮ",
-      rulesCurfewLabel: "ರಾತ್ರಿ ಪ್ರವೇಶ / ಕರ್ಫ್ಯೂ ಸಮಯ",
+      rulesCurfewLabel: "ಗೇಟ್ ಮುಚ್ಚುವ ಸಮಯ",
       rulesNoticeLabel: "ನೋಟಿಸ್ ಅವಧಿ",
-      rulesDepositLabel: "ಭದ್ರತಾ ಠೇವಣಿ ಮತ್ತು ಮರುಪಾವತಿ",
-      todoCallNote: "ಖಚಿತಪಡಿಸಲು 08460 204891 ಗೆ ಕರೆ ಮಾಡಿ",
+      rulesDepositLabel: "ಭದ್ರತಾ ಠೇವಣಿ",
+      todoCallNote: "ವಾರದ ಮೆನು ಮತ್ತು ಲಭ್ಯತೆಗಾಗಿ 08460 204891 ಗೆ ಕರೆ ಮಾಡಿ",
       enquireBtn: "ಲಭ್ಯತೆ ವಿಚಾರಿಸಿ",
     },
     amenitiesPage: {
@@ -482,19 +481,18 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "ಸ್ವಚ್ಛತೆ, ಅನುಕೂಲ ಮತ್ತು ಪೋಷಕರ ನೆಮ್ಮದಿಗಾಗಿ ಪ್ರಚಾರ ಪೋಸ್ಟರ್‌ನಲ್ಲಿ ದೃಢೀಕರಿಸಿದ ಸೌಲಭ್ಯಗಳು",
       safetyFocusTitle: "ಸುರಕ್ಷತೆ ಮತ್ತು ಮನೆಯಂತಹ ವಾತಾವರಣ",
       safetyFocusBody:
-        "ಶ್ರೀ ಸರ್ವ ಕೇವಲ ಮಹಿಳೆಯರಿಗಾಗಿ ಮೀಸಲಾದ ಪಿಜಿ ಆಗಿದೆ. 24×7 ಸಿಸಿಟಿವಿ ಕಣ್ಗಾವಲು, ಅಟ್ಯಾಚ್ಡ್ ಬಾತ್‌ರೂಮ್, 24 ಗಂಟೆ ಬಿಸಿ ನೀರು ಮತ್ತು ಸಹಕಾರಿ ಆಡಳಿತ ಮಂಡಳಿಯಿಂದಾಗಿ ಹೊರಗಿನಿಂದ ಬರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಸುರಕ್ಷಿತ ಅನುಭವ ನೀಡುತ್ತದೆ.",
-      foodBannerTitle: "ಊಟದ ಬಗ್ಗೆ ನಿವಾಸಿಗಳ ಅಭಿಪ್ರಾಯ",
+        "ಶ್ರೀ ಸರ್ವ ಕೇವಲ ಮಹಿಳೆಯರಿಗಾಗಿ ಮೀಸಲಾದ ಪಿಜಿ ಆಗಿದೆ. 24×7 ಸಿಸಿಟಿವಿ ಕಣ್ಗಾವಲು, ರಾತ್ರಿ 10:00 ಗಂಟೆಯ ಗೇಟ್ ಮುಚ್ಚುವ ಸಮಯ (24 ಗಂಟೆ ಪ್ರವೇಶವಿಲ್ಲ), ಅಟ್ಯಾಚ್ಡ್ ಬಾತ್‌ರೂಮ್ ಮತ್ತು 24 ಗಂಟೆ ಬಿಸಿ ನೀರಿನ ಸೌಲಭ್ಯವಿದೆ.",
+      foodBannerTitle: "ಊಟ ಮತ್ತು ಮೆಸ್ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದೆ",
       foodBannerBody:
-        "ದೈನಂದಿನ ಮೆನು ಮತ್ತು ಸಮಯ ಇನ್ನೂ ಪ್ರಕಟವಾಗಿಲ್ಲ, ಆದರೆ Google ವಿಮರ್ಶೆಗಳಲ್ಲಿ ಇಲ್ಲಿನ ಊಟದ ರುಚಿಯನ್ನು ಅತಿ ಹೆಚ್ಚು ಮೆಚ್ಚಲಾಗಿದೆ.",
+        "ಹೌದು, ಊಟ ಮತ್ತು ಮೆಸ್ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದ್ದು Google ವಿಮರ್ಶೆಗಳಲ್ಲಿ ರುಚಿಕರವಾಗಿದೆ ಎಂದು ಮೆಚ್ಚಲಾಗಿದೆ. ವಾರದ ಮೆನುವನ್ನು ವಿಚಾರಣೆಯಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಗಿ ಹಂಚಿಕೊಳ್ಳಲಾಗುತ್ತದೆ.",
     },
     galleryPage: {
       pageTitle: "ಫೋಟೋ ಗ್ಯಾಲರಿ",
-      pageSubtitle:
-        "ದೊಡ್ಡದಾಗಿ ನೋಡಲು ಯಾವುದೇ ಚಿತ್ರದ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ",
+      pageSubtitle: "ದೊಡ್ಡದಾಗಿ ನೋಡಲು ಯಾವುದೇ ಚಿತ್ರದ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ",
       filterAll: "ಎಲ್ಲಾ",
       filterExterior: "ಕಟ್ಟಡ ಮತ್ತು ಸ್ಥಳ",
       filterRooms: "ಕೊಠಡಿ ಮತ್ತು ಬಾತ್‌ರೂಮ್",
-      filterCommon: "ಊಟ ಮತ್ತು ವಾಷಿಂಗ್",
+      filterCommon: "ಮೆಸ್ ಮತ್ತು ವಾಷಿಂಗ್",
       placeholderNotice:
         "ಪಾರದರ್ಶಕ ಸೂಚನೆ: ಕೊಠಡಿಯ ನಿಜವಾದ ಫೋಟೋಗಳು ಮಾಲೀಕರಿಂದ ಬರಬೇಕಿದೆ. ನಕಲಿ ಸ್ಟಾಕ್ ಫೋಟೋಗಳ ಬದಲು ಸ್ಪಷ್ಟವಾದ ಮಾದರಿ ಚಿತ್ರಗಳನ್ನು ತೋರಿಸಲಾಗಿದೆ.",
       openLightbox: "ದೊಡ್ಡದಾಗಿ ನೋಡಿ",
@@ -505,13 +503,13 @@ export const dictionaries: Record<Locale, Dictionary> = {
     locationPage: {
       pageTitle: "ಸ್ಥಳ ಮತ್ತು ವಿಳಾಸ",
       pageSubtitle:
-        "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು, 3ನೇ ಕ್ರಾಸ್, ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್, ಅಶೋಕ ನಗರ, ತುಮಕೂರು",
+        "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು, ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆ, 3ನೇ ಕ್ರಾಸ್, ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್, ತುಮಕೂರು",
       addressCardTitle: "ಪಿಜಿ ವಿಳಾಸ",
       pincodeNote:
-        "ಪಿನ್‌ಕೋಡ್ ಸೂಚನೆ: 572101 (Justdial) vs 572102 (Google) — ನಿಖರ ಪಿನ್‌ಕೋಡ್ ಖಚಿತಪಡಿಸಬೇಕಿದೆ",
-      hoursCardTitle: "ಭೇಟಿ ಮತ್ತು ತೆರೆಯುವ ಸಮಯ",
+        "ಪಿನ್‌ಕೋಡ್ ಸೂಚನೆ: 572101 vs 572102 — ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯ ನಿಖರ ಪಿನ್‌ಕೋಡ್ ಖಚಿತಪಡಿಸಬೇಕಿದೆ",
+      hoursCardTitle: "ಗೇಟ್ ಪ್ರವೇಶ ಮತ್ತು ಭೇಟಿ ಸಮಯ",
       hoursConflictNote:
-        "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ವಿಭಿನ್ನ ಸಮಯ ತೋರಿಸಲಾಗಿದೆ (Justdial: 24 ಗಂಟೆ, Google: ರಾತ್ರಿ 10 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ). ಭೇಟಿ ನೀಡುವ ಮೊದಲು ಕರೆ ಮಾಡಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ಪಿಜಿ ಗೇಟ್ ಪ್ರವೇಶ ರಾತ್ರಿ 10:00 ಗಂಟೆಯವರೆಗೆ ಮಾತ್ರ ಲಭ್ಯವಿದೆ; 24 ಗಂಟೆ ಪ್ರವೇಶ ಲಭ್ಯವಿಲ್ಲ. ಹಗಲಿನಲ್ಲಿ ಭೇಟಿ ನೀಡುವ ಮೊದಲು ಕರೆ ಮಾಡಿ.",
     },
     reviewsPage: {
       pageTitle: "ಅತಿಥಿಗಳ ವಿಮರ್ಶೆಗಳು ಮತ್ತು ರೇಟಿಂಗ್",
@@ -525,7 +523,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     contact: {
       pageTitle: "ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ಭೇಟಿ ಕಾಯ್ದಿರಿಸಿ",
       pageSubtitle:
-        "ಭೇಟಿ ವಿನಂತಿಯನ್ನು ಕಳುಹಿಸಿ ಅಥವಾ ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಸಂದೇಶ ಕಳುಹಿಸಿ. ಕೊಠಡಿ, ಊಟ ಮತ್ತು ಸುರಕ್ಷತಾ ಪ್ರಶ್ನೆಗಳಿಗೆ ಪೋಷಕರು ಕರೆ ಮಾಡಬಹುದು.",
+        "ಕೊಠಡಿ ಲಭ್ಯತೆ ಅಥವಾ ವಾರದ ಊಟದ ಮೆನು ಪಡೆಯಲು ಭೇಟಿ ವಿನಂತಿ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
       formTitle: "ಭೇಟಿ ಕಾಯ್ದಿರಿಸಿ ಅಥವಾ ಕೊಠಡಿ ವಿಚಾರಣೆ",
       formSubtitle:
         "ಸಲ್ಲಿಸಿದ ನಂತರ ನೇರವಾಗಿ ವಾಟ್ಸಾಪ್ ಸಂದೇಶ ಕಳುಹಿಸುವ ಲಿಂಕ್ ಸಿಗುತ್ತದೆ",
@@ -535,13 +533,13 @@ export const dictionaries: Record<Locale, Dictionary> = {
       phonePlaceholder: "10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
       sharingLabel: "ಬೇಕಾದ ಶೇರಿಂಗ್ ವಿಧ",
       sharingOptions: {
-        ask: "ಆಯ್ಕೆಗಳು ಮತ್ತು ಬಾಡಿಗೆ ತಿಳಿಸಿ",
-        single: "ಸಿಂಗಲ್ ಕೊಠಡಿ (ಲಭ್ಯವಿದ್ದರೆ)",
-        double: "2-ಶೇರಿಂಗ್",
-        triple: "3-ಶೇರಿಂಗ್ / ಮಲ್ಟಿ-ಶೇರಿಂಗ್",
+        ask: "ಲಭ್ಯವಿರುವ ಆಯ್ಕೆಗಳು ತಿಳಿಸಿ",
+        single: "ಸಿಂಗಲ್ ಶೇರಿಂಗ್ (₹9,000 – ₹12,000)",
+        double: "ಡಬಲ್ ಶೇರಿಂಗ್ (₹6,000 – ₹10,000)",
+        triple: "ತ್ರಿಬಲ್ ಶೇರಿಂಗ್ (₹5,000 – ₹8,000)",
       },
       moveInLabel: "ಸೇರುವ ನಿರೀಕ್ಷಿತ ದಿನಾಂಕ",
-      messageLabel: "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು (ಊಟ, ಠೇವಣಿ, ಸಮಯ)",
+      messageLabel: "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು (ವಾರದ ಮೆನು, ಎಸಿ ಆಯ್ಕೆ, ಭೇಟಿ ಸಮಯ)",
       messagePlaceholder:
         "ನೀವು ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ವಿದ್ಯಾರ್ಥಿನಿಯೇ ಅಥವಾ ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯೇ ಎಂದು ತಿಳಿಸಿ",
       submitBtn: "ವಿಚಾರಣೆ ಸಲ್ಲಿಸಿ",
@@ -549,7 +547,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       whatsappDirectBtn: "ವಾಟ್ಸಾಪ್ ಚಾಟ್ ಮಾಡಿ",
       successTitle: "ನಿಮ್ಮ ವಿಚಾರಣೆ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
       successBody:
-        "ತಕ್ಷಣದ ಮಾಹಿತಿಗಾಗಿ ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಸಂದೇಶ ಕಳುಹಿಸಿ ಅಥವಾ 08460 204891 ಗೆ ಕರೆ ಮಾಡಿ.",
+        "ತಕ್ಷಣದ ಮಾಹಿತಿ ಮತ್ತು ವಾರದ ಮೆನುಗಾಗಿ ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಸಂದೇಶ ಕಳುಹಿಸಿ ಅಥವಾ 08460 204891 ಗೆ ಕರೆ ಮಾಡಿ.",
       sendViaWhatsappBtn: "ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಕಳುಹಿಸಿ",
       errorFallback:
         "ಈಗ ಸಲ್ಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು 08460 204891 ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಮಾಡಿ.",
@@ -558,19 +556,19 @@ export const dictionaries: Record<Locale, Dictionary> = {
       secondaryPhoneLabel: "ಪರ್ಯಾಯ ಸಂಖ್ಯೆಗಳು (ಖಚಿತಪಡಿಸಬೇಕಿದೆ)",
       secondaryConfirmNote:
         "ಪ್ರಚಾರ ವೀಡಿಯೊ ಚಿತ್ರದಲ್ಲಿ ಕಂಡ ಸಂಖ್ಯೆಗಳು — ಮಾಲೀಕರೊಂದಿಗೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ",
-      hoursLabel: "ಭೇಟಿ ಸಮಯ",
+      hoursLabel: "ಗೇಟ್ ಪ್ರವೇಶ",
     },
     badges: {
       confirm: "ಖಚಿತಪಡಿಸಿ",
-      todo: "ಬಾಕಿ ಇದೆ",
+      todo: "ವಿನಂತಿಯ ಮೇರೆಗೆ ಮೆನು",
       placeholder: "ಮಾದರಿ ಚಿತ್ರ",
     },
     footer: {
       about:
-        "2024ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಮಹಿಳೆಯರ ಪಿಜಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿಯರ ವಸತಿ ನಿಲಯ — ತುಮಕೂರಿನ ಬಿ.ಎಚ್. ರೋಡ್ / ಎಸ್.ಎಸ್. ಸರ್ಕಲ್‌ನಲ್ಲಿ ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು.",
+        "2024ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಮಹಿಳೆಯರ ಪಿಜಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿಯರ ವಸತಿ ನಿಲಯ — ತುಮಕೂರಿನ ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು.",
       quickLinks: "ಪುಟಗಳು",
       contactTitle: "ವಿಳಾಸ ಮತ್ತು ದೂರವಾಣಿ",
-      visitingHoursLabel: "ಭೇಟಿ ಸಮಯ:",
+      visitingHoursLabel: "ಗೇಟ್ ಪ್ರವೇಶ:",
       rights: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ, ತುಮಕೂರು",
       parentNote: "ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ",
     },

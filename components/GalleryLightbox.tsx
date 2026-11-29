@@ -94,7 +94,7 @@ export function GalleryLightbox({
         </div>
       )}
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {visiblePhotos.map((photo, idx) => (
           <figure key={photo.id} className="card-surface card-surface-hover p-2">
             <button
@@ -103,7 +103,7 @@ export function GalleryLightbox({
               aria-label={`${t.galleryPage.openLightbox}: ${
                 locale === "kn" ? photo.titleKn : photo.titleEn
               }`}
-              className="group relative block aspect-[3/2] w-full overflow-hidden rounded-[8px] bg-[var(--color-surface-subtle)] text-left"
+              className="group relative block aspect-[3/4] w-full overflow-hidden rounded-[8px] bg-[var(--color-surface-subtle)] text-left"
             >
               <Image
                 src={photo.src}
@@ -111,8 +111,8 @@ export function GalleryLightbox({
                 width={photo.width}
                 height={photo.height}
                 loading="lazy"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="h-full w-full object-cover"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                className="h-full w-full object-cover object-center"
               />
               <span className="absolute right-2.5 bottom-2.5 inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--color-border)] bg-white/95 text-[var(--color-text)] opacity-90 transition-opacity group-hover:opacity-100">
                 <Expand className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />

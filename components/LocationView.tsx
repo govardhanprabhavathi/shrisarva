@@ -75,22 +75,17 @@ export function LocationView() {
             </div>
 
             <div className="card-surface space-y-3 p-6">
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex items-center gap-2.5">
-                  <Clock
-                    className="h-[18px] w-[18px] text-[var(--color-primary)]"
-                    strokeWidth={1.5}
-                    aria-hidden="true"
-                  />
-                  <h2
-                    className={`font-heading text-lg font-medium ${locale === "kn" ? "font-kannada" : ""}`}
-                  >
-                    {t.locationPage.hoursCardTitle}
-                  </h2>
-                </div>
-                <span className="text-xs font-medium text-[var(--color-muted)]">
-                  {t.badges.confirm}
-                </span>
+              <div className="flex items-center gap-2.5">
+                <Clock
+                  className="h-[18px] w-[18px] text-[var(--color-primary)]"
+                  strokeWidth={1.5}
+                  aria-hidden="true"
+                />
+                <h2
+                  className={`font-heading text-lg font-medium ${locale === "kn" ? "font-kannada" : ""}`}
+                >
+                  {t.locationPage.hoursCardTitle}
+                </h2>
               </div>
               <p
                 className={`text-sm font-medium text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}

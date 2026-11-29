@@ -248,56 +248,51 @@ export function HomeView() {
             </div>
 
             <div className="grid gap-6 lg:grid-cols-12">
-              {/* Primary tariff card (7 cols) */}
+              {/* Sharing & rent tiers card (7 cols) */}
               <div className="card-surface flex flex-col justify-between border-t-2 border-t-[var(--color-accent)] p-6 lg:col-span-7">
                 <div>
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3
-                      className={`font-heading text-lg font-medium text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}
-                    >
-                      {locale === "kn"
-                        ? site.roomTiers[0].titleKn
-                        : site.roomTiers[0].titleEn}
-                    </h3>
-                    <span className="text-xs font-medium text-[var(--color-muted)]">
-                      {t.badges.confirm}
-                    </span>
-                  </div>
-
-                  <p
-                    className={`tabular-nums mt-2 font-heading text-3xl font-medium text-[var(--color-primary)] ${locale === "kn" ? "font-kannada" : ""}`}
+                  <h3
+                    className={`font-heading text-lg font-medium text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}
                   >
                     {locale === "kn"
-                      ? site.roomTiers[0].priceLabelKn
-                      : site.roomTiers[0].priceLabelEn}
-                  </p>
+                      ? "ಶೇರಿಂಗ್ ಆಯ್ಕೆಗಳು ಮತ್ತು ತಿಂಗಳ ಬಾಡಿಗೆ"
+                      : "Sharing options & monthly rent"}
+                  </h3>
 
-                  <ul className="mt-5 grid gap-2.5 text-sm text-[var(--color-text-secondary)] sm:grid-cols-2">
-                    {(locale === "kn"
-                      ? site.roomTiers[0].highlightsKn
-                      : site.roomTiers[0].highlightsEn
-                    ).map((line) => (
-                      <li
-                        key={line}
-                        className={`flex items-start gap-2 ${locale === "kn" ? "font-kannada" : ""}`}
+                  <dl className="mt-4 divide-y divide-[var(--color-border)]">
+                    {site.roomTiers.map((tier) => (
+                      <div
+                        key={tier.id}
+                        className="flex flex-wrap items-baseline justify-between gap-2 py-3"
                       >
-                        <span
-                          aria-hidden="true"
-                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-primary)]"
-                        />
-                        <span>{line}</span>
-                      </li>
+                        <dt
+                          className={`font-heading text-base font-medium text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}
+                        >
+                          {locale === "kn" ? tier.titleKn : tier.titleEn}
+                        </dt>
+                        <dd
+                          className={`tabular-nums font-heading text-lg font-medium text-[var(--color-primary)] ${locale === "kn" ? "font-kannada" : ""}`}
+                        >
+                          {locale === "kn" ? tier.priceLabelKn : tier.priceLabelEn}
+                        </dd>
+                      </div>
                     ))}
-                  </ul>
+                  </dl>
+
+                  <p
+                    className={`mt-4 text-sm leading-relaxed text-[var(--color-text-secondary)] ${locale === "kn" ? "font-kannada" : ""}`}
+                  >
+                    {locale === "kn"
+                      ? site.food.reviewHighlightKn
+                      : site.food.reviewHighlightEn}
+                  </p>
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--color-border)] pt-4">
                   <p
-                    className={`text-xs text-[var(--color-muted)] sm:text-[13px] ${locale === "kn" ? "font-kannada" : ""}`}
+                    className={`tabular-nums text-xs font-medium text-[var(--color-text)] sm:text-[13px] ${locale === "kn" ? "font-kannada" : ""}`}
                   >
-                    {locale === "kn"
-                      ? site.roomTiers[0].noteKn
-                      : site.roomTiers[0].noteEn}
+                    {locale === "kn" ? site.rules.depositKn : site.rules.depositEn}
                   </p>
                   <Link
                     href="/contact"
@@ -308,53 +303,65 @@ export function HomeView() {
                 </div>
               </div>
 
-              {/* Compact transparent policy ledger (5 cols) */}
+              {/* Entry & house rules ledger (5 cols) */}
               <div className="card-surface flex flex-col justify-between bg-[var(--color-bg)]/55 p-6 lg:col-span-5">
                 <div>
                   <h3
                     className={`font-heading text-base font-medium text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}
                   >
-                    {locale === "kn"
-                      ? site.roomTiers[1].titleKn
-                      : site.roomTiers[1].titleEn}
+                    {t.rooms.rulesSectionTitle}
                   </h3>
                   <p
                     className={`mt-1 text-sm text-[var(--color-muted)] ${locale === "kn" ? "font-kannada" : ""}`}
                   >
                     {locale === "kn"
-                      ? site.roomTiers[1].priceLabelKn
-                      : site.roomTiers[1].priceLabelEn}
+                      ? site.hours.displayKn
+                      : site.hours.displayEn}
                   </p>
 
                   <dl className="mt-4 divide-y divide-[var(--color-border)] text-sm">
                     {[
                       {
-                        label: t.rooms.rulesVisitorLabel,
-                        value: site.rules.visitors,
+                        label: t.rooms.rulesCurfewLabel,
+                        value:
+                          locale === "kn"
+                            ? site.rules.curfewKn
+                            : site.rules.curfewEn,
                       },
                       {
-                        label: t.rooms.rulesCurfewLabel,
-                        value: site.rules.curfew,
+                        label: t.rooms.rulesVisitorLabel,
+                        value:
+                          locale === "kn"
+                            ? site.rules.visitorsKn
+                            : site.rules.visitorsEn,
                       },
                       {
                         label: t.rooms.rulesNoticeLabel,
-                        value: site.rules.noticePeriod,
+                        value:
+                          locale === "kn"
+                            ? site.rules.noticePeriodKn
+                            : site.rules.noticePeriodEn,
                       },
                       {
                         label: t.rooms.rulesDepositLabel,
-                        value: site.rules.depositRefund,
+                        value:
+                          locale === "kn"
+                            ? site.rules.depositKn
+                            : site.rules.depositEn,
                       },
                     ].map((row) => (
                       <div
                         key={row.label}
-                        className="flex items-center justify-between gap-3 py-2.5"
+                        className="flex items-start justify-between gap-4 py-2.5"
                       >
                         <dt
-                          className={`text-[var(--color-text-secondary)] ${locale === "kn" ? "font-kannada" : ""}`}
+                          className={`shrink-0 text-[var(--color-text-secondary)] ${locale === "kn" ? "font-kannada" : ""}`}
                         >
                           {row.label}
                         </dt>
-                        <dd className="text-xs font-medium text-[var(--color-muted)]">
+                        <dd
+                          className={`text-right text-xs font-medium text-[var(--color-text)] ${locale === "kn" ? "font-kannada" : ""}`}
+                        >
                           {row.value}
                         </dd>
                       </div>
@@ -406,7 +413,7 @@ export function HomeView() {
             </Link>
           </div>
 
-          <GalleryLightbox photos={site.gallery.slice(0, 3)} />
+          <GalleryLightbox photos={site.gallery} />
         </Reveal>
       </section>
 

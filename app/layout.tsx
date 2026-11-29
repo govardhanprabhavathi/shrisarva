@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description:
-    "Shri Sarva Ladies PG — safe, comfortable, and affordable women's PG and girls' hostel opposite Tumkur University on BH Road, Tumkur. Rated 4.9/5 with AC rooms, 24x7 CCTV, and 24-hour hot water. Starting ₹6,000/month.",
+    "Shri Sarva Ladies PG — safe, comfortable, and affordable women's PG and girls' hostel opposite Tumkur University in Siddaganga Badavane, Tumakuru. Rated 4.9/5 with AC rooms, 24x7 CCTV, 24-hour hot water, and mess facility. Rent from ₹5,000/month.",
   keywords: [...site.seo.keywords],
   alternates: {
     canonical: "/",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: `${site.name} | Women's PG Opposite Tumkur University`,
     description:
-      "Rated 4.9/5 ladies PG in Tumkur with AC rooms, 24x7 CCTV, attached bathrooms, free Wi-Fi, and 24-hour hot water. Starting from ₹6,000/month.",
+      "Rated 4.9/5 ladies PG in Siddaganga Badavane, Tumakuru with AC rooms, 24x7 CCTV, attached bathrooms, free Wi-Fi, 24-hour hot water, and mess facility. Rent from ₹5,000/month.",
     images: [
       {
         url: "/images/og-preview.webp",

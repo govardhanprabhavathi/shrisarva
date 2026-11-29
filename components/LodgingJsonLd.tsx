@@ -8,7 +8,7 @@ export function LodgingJsonLd() {
     description: `${site.tagline.en}. ${site.audienceEn}. ${site.address.landmarkEn}, Tumkur.`,
     url: SITE_URL,
     telephone: `+91-${site.contact.primaryPhoneRaw.replace(/^0/, "")}`,
-    priceRange: "From ₹6,000/month",
+    priceRange: "₹5,000 - ₹12,000/month",
     image: `${SITE_URL}/images/og-preview.webp`,
     address: {
       "@type": "PostalAddress",
