@@ -4,7 +4,7 @@ import { GalleryView } from "@/components/GalleryView";
 export const metadata: Metadata = {
   title: "Photo Gallery",
   description:
-    "Property preview and gallery for Shri Sarva Ladies PG, 2nd Floor Hashtag Cafe building, opposite Tumkur University, BH Road.",
+    "Property gallery for Shri Sarva Boys & Girls PG, 2nd Floor Hashtag Cafe building, Siddaganga Badavane, opposite Tumkur University, BH Road.",
   alternates: { canonical: "/gallery" },
 };
 

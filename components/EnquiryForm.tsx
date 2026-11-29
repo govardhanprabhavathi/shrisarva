@@ -28,7 +28,7 @@ export function EnquiryForm() {
 
   const buildWhatsappPrefill = () => {
     const lines = [
-      "Hi, I'm interested in a room at Shri Sarva Ladies PG.",
+      "Hi, I'm interested in a room at Shri Sarva Boys & Girls PG.",
       name ? `Name: ${name}` : null,
       phone ? `Phone: ${phone}` : null,
       sharingType ? `Sharing preference: ${sharingType}` : null,

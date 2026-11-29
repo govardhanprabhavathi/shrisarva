@@ -50,7 +50,7 @@ export async function POST(request: Request) {
   }
 
   const summaryLines = [
-    "Hi, I'm interested in a room at Shri Sarva Ladies PG.",
+    "Hi, I'm interested in a room at Shri Sarva Boys & Girls PG.",
     `Name: ${name}`,
     `Phone: ${phone}`,
     `Sharing preference: ${sharingType}`,

@@ -29,7 +29,7 @@ export function HomeView() {
       <section className="relative flex min-h-[480px] items-center overflow-hidden border-b border-[var(--color-border)] bg-[#0B2B34] sm:min-h-[540px] lg:min-h-[600px]">
         <Image
           src="/images/heroimg.jpeg"
-          alt="Shri Sarva Ladies PG building exterior with terracotta panels and glass facade opposite Tumkur University"
+          alt="Shri Sarva Boys & Girls PG building exterior with terracotta panels and glass facade opposite Tumkur University"
           fill
           priority
           sizes="100vw"
@@ -477,7 +477,7 @@ export function HomeView() {
           <div className="grid gap-6 lg:grid-cols-12">
             <div className="card-surface overflow-hidden p-2 lg:col-span-7">
               <iframe
-                title="Shri Sarva Ladies PG Location Map — Opposite Tumkur University"
+                title="Shri Sarva Boys & Girls PG Location Map — Opposite Tumkur University"
                 src={site.address.mapsEmbedUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

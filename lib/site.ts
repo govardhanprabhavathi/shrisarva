@@ -80,23 +80,23 @@ export const SITE_URL =
   "https://shrisarvaladiespg.vercel.app";
 
 export const site = {
-  name: "Shri Sarva Ladies PG",
+  name: "Shri Sarva Boys & Girls PG",
   shortName: "Shri Sarva",
-  googleListingName: "Shri Sarva Ladies PG",
-  typeEn: "Women's PG & Girls' Hostel",
-  typeKn: "ಮಹಿಳೆಯರ ಪಿಜಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿಯರ ವಸತಿ ನಿಲಯ",
-  audienceEn: "Women, college students, and working women (girls only)",
-  audienceKn: "ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ",
+  googleListingName: "Shri Sarva Boys & Girls PG",
+  typeEn: "Boys & Girls PG & Hostel",
+  typeKn: "ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ ಮತ್ತು ವಸತಿ ನಿಲಯ",
+  audienceEn: "Students and working professionals (Boys & Girls)",
+  audienceKn: "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥರಿಗೆ (ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರು)",
   established: 2024,
 
   tagline: {
-    en: "Safe, comfortable and affordable stay for women",
+    en: "Safe, comfortable and affordable stay for boys & girls",
     kn: "ಸುರಕ್ಷಿತ, ಸುಖಕರ ಹಾಗೂ ಕೈಗೆಟುಕುವ ದರದಲ್ಲಿ ವಾಸ್ತವ್ಯ!",
   },
 
   heroHeadline: {
-    en: "Safe, comfortable stay for women, opposite Tumkur University",
-    kn: "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು ಮಹಿಳೆಯರಿಗೆ ಸುರಕ್ಷಿತ ಹಾಗೂ ಸುಖಕರ ವಾಸ್ತವ್ಯ",
+    en: "Safe, comfortable stay for boys & girls, opposite Tumkur University",
+    kn: "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರಿಗೆ ಸುರಕ್ಷಿತ ಹಾಗೂ ಸುಖಕರ ವಾಸ್ತವ್ಯ",
   },
 
   contact: {
@@ -106,7 +106,7 @@ export const site = {
     whatsappNumberE164: "918460204891",
     whatsappNumberStatus: "CONFIRM" as ConfirmStatus,
     whatsappPrefill:
-      "Hi, I'm interested in a room at Shri Sarva Ladies PG",
+      "Hi, I'm interested in a room at Shri Sarva Boys & Girls PG",
     secondaryNumbers: [
       {
         number: "8747870399",
@@ -285,8 +285,8 @@ export const site = {
       icon: "cctv",
       titleEn: "24×7 CCTV security",
       titleKn: "24×7 ಸಿಸಿಟಿವಿ ಭದ್ರತೆ",
-      descEn: "Continuous CCTV monitoring and 10:00 PM gate closing for women's safety",
-      descKn: "ಮಹಿಳೆಯರ ಸುರಕ್ಷತೆಗಾಗಿ ನಿರಂತರ ಸಿಸಿಟಿವಿ ಕಣ್ಗಾವಲು ಮತ್ತು ರಾತ್ರಿ 10:00 ಗೇಟ್ ನಿಯಮ",
+      descEn: "Continuous CCTV monitoring and 10:00 PM gate closing for resident safety",
+      descKn: "ನಿವಾಸಿಗಳ ಸುರಕ್ಷತೆಗಾಗಿ ನಿರಂತರ ಸಿಸಿಟಿವಿ ಕಣ್ಗಾವಲು ಮತ್ತು ರಾತ್ರಿ 10:00 ಗೇಟ್ ನಿಯಮ",
       category: "safety",
       verified: true,
     },
@@ -474,8 +474,8 @@ export const site = {
       captionKn:
         "ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರಿನ ಕಟ್ಟಡ ಮತ್ತು ಪ್ರವೇಶ ದ್ವಾರ.",
       altEn:
-        "Shri Sarva Ladies PG building exterior with terracotta panels, glass facade, and main entrance",
-      altKn: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ ಕಟ್ಟಡದ ಹೊರನೋಟ ಮತ್ತು ಪ್ರವೇಶ ದ್ವಾರ",
+        "Shri Sarva Boys & Girls PG building exterior with terracotta panels, glass facade, and main entrance",
+      altKn: "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ ಕಟ್ಟಡದ ಹೊರನೋಟ ಮತ್ತು ಪ್ರವೇಶ ದ್ವಾರ",
     },
     {
       id: "bedroom-furnished",
@@ -485,15 +485,15 @@ export const site = {
       category: "rooms",
       isPlaceholder: false,
       status: "CONFIRMED",
-      titleEn: "Furnished ladies bedroom",
-      titleKn: "ಸುಸಜ್ಜಿತ ಮಹಿಳೆಯರ ಕೊಠಡಿ",
+      titleEn: "Furnished PG bedroom",
+      titleKn: "ಸುಸಜ್ಜಿತ ಪಿಜಿ ಕೊಠಡಿ",
       captionEn:
         "Clean tiled room with beds, individual wardrobe with mirror, curtains, and natural ventilation.",
       captionKn:
         "ಹಾಸಿಗೆಗಳು, ಕನ್ನಡಿ ಸಹಿತ ವಾರ್ಡ್‌ರೋಬ್, ಕರ್ಟನ್‌ಗಳು ಮತ್ತು ಉತ್ತಮ ಗಾಳಿ ಬೆಳಕಿರುವ ಸ್ವಚ್ಛ ಕೊಠಡಿ.",
       altEn:
-        "Furnished double-bed ladies PG bedroom with wardrobe, mirror, curtains, and ceiling fan",
-      altKn: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿಯ ಸುಸಜ್ಜಿತ ಕೊಠಡಿ",
+        "Furnished double-bed PG bedroom with wardrobe, mirror, curtains, and ceiling fan",
+      altKn: "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿಯ ಸುಸಜ್ಜಿತ ಕೊಠಡಿ",
     },
     {
       id: "bedroom-sharing",
@@ -510,8 +510,8 @@ export const site = {
       captionKn:
         "ಸಿಂಗಲ್, ಡಬಲ್ ಮತ್ತು ತ್ರಿಬಲ್ ಶೇರಿಂಗ್ ಆಯ್ಕೆಗಳೊಂದಿಗೆ ವಿಶಾಲವಾದ ಕೊಠಡಿಗಳು.",
       altEn:
-        "Shri Sarva Ladies PG bedroom showing spacious flooring and single, 2-sharing, and 3-sharing beds",
-      altKn: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ ಶೇರಿಂಗ್ ಕೊಠಡಿಗಳು",
+        "Shri Sarva Boys & Girls PG bedroom showing spacious flooring and single, 2-sharing, and 3-sharing beds",
+      altKn: "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ ಶೇರಿಂಗ್ ಕೊಠಡಿಗಳು",
     },
     {
       id: "washing-area",
@@ -528,8 +528,8 @@ export const site = {
       captionKn:
         "ನಿವಾಸಿಗಳಿಗಾಗಿ ಸ್ವಚ್ಛವಾಗಿ ನಿರ್ವಹಿಸಲಾದ ಉಚಿತ ವಾಷಿಂಗ್ ಮಷಿನ್ ಮತ್ತು ವಾಶ್ ಬೇಸಿನ್ ಪ್ರದೇಶ.",
       altEn:
-        "Washing machine and washbasin with mirror in the utility area at Shri Sarva Ladies PG",
-      altKn: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿಯ ವಾಷಿಂಗ್ ಮಷಿನ್ ಪ್ರದೇಶ",
+        "Washing machine and washbasin with mirror in the utility area at Shri Sarva Boys & Girls PG",
+      altKn: "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿಯ ವಾಷಿಂಗ್ ಮಷಿನ್ ಪ್ರದೇಶ",
     },
   ] as GalleryPhoto[],
 
@@ -538,12 +538,12 @@ export const site = {
       id: "safety-security",
       category: "safety",
       status: "CONFIRMED",
-      questionEn: "What safety measures are in place for women and students?",
-      questionKn: "ಮಹಿಳೆಯರು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಯಾವ ಸುರಕ್ಷತಾ ಕ್ರಮಗಳಿವೆ?",
+      questionEn: "What safety measures are in place for boys and girls?",
+      questionKn: "ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರಿಗೆ ಯಾವ ಸುರಕ್ಷತಾ ಕ್ರಮಗಳಿವೆ?",
       answerEn:
-        "Shri Sarva is exclusively for women and students, with 24×7 CCTV monitoring and a strict 10:00 PM gate closing time (no 24-hour entry). Google reviewers also note supportive management and good security.",
+        "Shri Sarva Boys & Girls PG provides 24×7 CCTV monitoring and a strict 10:00 PM gate closing time (no 24-hour entry). Google reviewers also note supportive management and good security.",
       answerKn:
-        "ಶ್ರೀ ಸರ್ವ ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ ಮೀಸಲಾದ ಪಿಜಿ ಆಗಿದ್ದು 24×7 ಸಿಸಿಟಿವಿ ಭದ್ರತೆ ಮತ್ತು ರಾತ್ರಿ 10:00 ಗಂಟೆಯ ಗೇಟ್ ನಿಯಮವನ್ನು ಹೊಂದಿದೆ (24 ಗಂಟೆ ಪ್ರವೇಶ ಲಭ್ಯವಿಲ್ಲ).",
+        "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ 24×7 ಸಿಸಿಟಿವಿ ಭದ್ರತೆ ಮತ್ತು ರಾತ್ರಿ 10:00 ಗಂಟೆಯ ಗೇಟ್ ನಿಯಮವನ್ನು ಹೊಂದಿದೆ (24 ಗಂಟೆ ಪ್ರವೇಶ ಲಭ್ಯವಿಲ್ಲ).",
     },
     {
       id: "visiting-hours",
@@ -593,12 +593,12 @@ export const site = {
 
   seo: {
     keywords: [
-      "ladies PG in Tumakuru",
-      "ladies PG Siddaganga Badavane Tumakuru",
-      "girls hostel near Tumkur University",
-      "women's PG BH Road Tumkur",
-      "Shri Sarva Ladies PG",
-      "AC ladies PG Tumkur",
+      "boys and girls PG in Tumakuru",
+      "boys and girls PG Siddaganga Badavane Tumakuru",
+      "boys and girls hostel near Tumkur University",
+      "PG on BH Road Tumkur",
+      "Shri Sarva Boys & Girls PG",
+      "AC PG Tumkur",
     ],
   },
 } as const;

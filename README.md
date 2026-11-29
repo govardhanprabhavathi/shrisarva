@@ -1,6 +1,6 @@
-# Shri Sarva Ladies PG — Website
+# Shri Sarva Boys & Girls PG — Website
 
-Mobile-first, bilingual (**English + Kannada**) marketing website for **Shri Sarva Ladies PG**, a women's PG / girls' hostel opposite Tumkur University in Tumkur, Karnataka.
+Mobile-first, bilingual (**English + Kannada**) marketing website for **Shri Sarva Boys & Girls PG**, a PG and hostel for boys & girls opposite Tumkur University in Siddaganga Badavane, Tumakuru, Karnataka.
 
 Built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**, ready for Vercel deployment.
 

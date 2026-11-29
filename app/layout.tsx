@@ -44,11 +44,11 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${site.name} | Girls' Hostel Opposite Tumkur University`,
+    default: `${site.name} | Hostel Opposite Tumkur University`,
     template: `%s | ${site.name}`,
   },
   description:
-    "Shri Sarva Ladies PG — safe, comfortable, and affordable women's PG and girls' hostel opposite Tumkur University in Siddaganga Badavane, Tumakuru. Rated 4.9/5 with AC rooms, 24x7 CCTV, 24-hour hot water, and mess facility. Rent from ₹5,000/month.",
+    "Shri Sarva Boys & Girls PG — safe, comfortable, and affordable PG and hostel for boys & girls opposite Tumkur University in Siddaganga Badavane, Tumakuru. Rated 4.9/5 with AC rooms, 24x7 CCTV, 24-hour hot water, and mess facility. Rent from ₹5,000/month.",
   keywords: [...site.seo.keywords],
   alternates: {
     canonical: "/",
@@ -58,15 +58,15 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: site.name,
-    title: `${site.name} | Women's PG Opposite Tumkur University`,
+    title: `${site.name} | Opposite Tumkur University`,
     description:
-      "Rated 4.9/5 ladies PG in Siddaganga Badavane, Tumakuru with AC rooms, 24x7 CCTV, attached bathrooms, free Wi-Fi, 24-hour hot water, and mess facility. Rent from ₹5,000/month.",
+      "Rated 4.9/5 Boys & Girls PG in Siddaganga Badavane, Tumakuru with AC rooms, 24x7 CCTV, attached bathrooms, free Wi-Fi, 24-hour hot water, and mess facility. Rent from ₹5,000/month.",
     images: [
       {
         url: "/images/og-preview.webp",
         width: 1200,
         height: 630,
-        alt: "Shri Sarva Ladies PG opposite Tumkur University, Tumkur",
+        alt: "Shri Sarva Boys & Girls PG opposite Tumkur University, Tumakuru",
       },
     ],
   },
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${site.name} | Opposite Tumkur University`,
     description:
-      "Rated 4.9/5 women's PG and girls' hostel on BH Road, Tumkur. AC rooms, 24x7 CCTV, 24-hour hot water.",
+      "Rated 4.9/5 Boys & Girls PG and hostel on BH Road, Tumakuru. AC rooms, 24x7 CCTV, 24-hour hot water.",
     images: ["/images/og-preview.webp"],
   },
 };

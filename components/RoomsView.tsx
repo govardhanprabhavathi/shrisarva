@@ -169,7 +169,7 @@ export function RoomsView() {
               </p>
               <div className="mt-3 flex flex-wrap items-center gap-4">
                 <a
-                  href={getWhatsAppUrl("Hi, please share the weekly food menu and bed availability for Shri Sarva Ladies PG.")}
+                  href={getWhatsAppUrl("Hi, please share the weekly food menu and bed availability for Shri Sarva Boys & Girls PG.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`text-sm font-medium text-[var(--color-primary)] underline-offset-4 hover:underline ${locale === "kn" ? "font-kannada" : ""}`}

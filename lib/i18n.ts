@@ -192,7 +192,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       langSwitchLabel: "ಕನ್ನಡ",
     },
     hero: {
-      eyebrow: "Opposite Tumkur University · Established 2024 · Women only",
+      eyebrow: "Opposite Tumkur University · Established 2024 · Boys & Girls PG",
       ctaCall: "Call 08460 204891",
       ctaWhatsapp: "WhatsApp Enquiry",
       ctaVisit: "Book a Visit",
@@ -200,7 +200,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       hoursBanner: "Gate entry until 10:00 PM",
       landmarkPill: "2nd Floor, Hashtag Cafe Building, Siddaganga Badavane",
       buildingNote:
-        "Calm, parent-trusted stay for students and working women in Siddaganga Badavane, Tumakuru",
+        "Calm, parent-trusted stay for boys, girls, students, and working professionals in Siddaganga Badavane, Tumakuru",
       dossierTitle: "Residence overview",
       dossierFloorLabel: "Building",
       dossierFloorValue: "2nd Floor, Hashtag Cafe bldg",
@@ -232,7 +232,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "Single, double, and triple sharing options with ₹2,000 security deposit and food/mess facility available.",
       roomsCta: "Room details & rules",
       galleryEyebrow: "Property gallery",
-      galleryTitle: "Inside Shri Sarva Ladies PG",
+      galleryTitle: "Inside Shri Sarva Boys & Girls PG",
       gallerySubtitle:
         "Real photographs of our building exterior, furnished sharing rooms, and washing machine utility area.",
       galleryCta: "Open full gallery",
@@ -259,12 +259,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "Confirmed rent tiers, ₹2,000 deposit, food/mess availability, and 10:00 PM gate closing policy",
       finalCtaTitle: "Planning a stay near Tumkur University?",
       finalCtaSubtitle:
-        "Speak directly with Shri Sarva Ladies PG management for bed availability and the weekly food menu",
+        "Speak directly with Shri Sarva Boys & Girls PG management for bed availability and the weekly food menu",
     },
     rooms: {
       pageTitle: "Rooms & Monthly Rent",
       pageSubtitle:
-        "Single, double, and triple sharing rooms in Siddaganga Badavane, opposite Tumkur University, with ₹2,000 security deposit",
+        "Single, double, and triple sharing rooms for boys & girls in Siddaganga Badavane, opposite Tumkur University, with ₹2,000 security deposit",
       startingBadge: "Confirmed tariff",
       confirmBannerTitle: "Rent, deposit & meals summary",
       foodSectionTitle: "Food & mess facility",
@@ -277,12 +277,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
       enquireBtn: "Enquire for availability",
     },
     amenitiesPage: {
-      pageTitle: "Amenities & Women's Safety",
+      pageTitle: "Amenities & Hostel Safety",
       pageSubtitle:
         "Verified facilities from the PG's promo poster, built around comfort, hygiene, and parent peace of mind",
       safetyFocusTitle: "Built for safety and homely comfort",
       safetyFocusBody:
-        "Shri Sarva is strictly a women's PG and girls' hostel. With 24×7 CCTV monitoring, a 10:00 PM gate closing time (no 24-hour entry), attached bathrooms, 24-hour hot water, and supportive management, students settle in with confidence.",
+        "Shri Sarva is a Boys & Girls PG and student hostel. With 24×7 CCTV monitoring, a 10:00 PM gate closing time (no 24-hour entry), attached bathrooms, 24-hour hot water, and supportive management, residents settle in with confidence.",
       foodBannerTitle: "Food & mess facility available",
       foodBannerBody:
         "Yes, food/mess facility is available and praised as tasty in Google reviews. Call or message on WhatsApp and management will share the weekly menu separately.",
@@ -366,12 +366,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     footer: {
       about:
-        "Women's PG and girls' hostel established in 2024 in Siddaganga Badavane, opposite Tumkur University on BH Road / S S Circle, Tumakuru.",
+        "Boys & Girls PG and hostel established in 2024 in Siddaganga Badavane, opposite Tumkur University on BH Road / S S Circle, Tumakuru.",
       quickLinks: "Pages",
       contactTitle: "Address & phone",
       visitingHoursLabel: "Gate entry:",
-      rights: "Shri Sarva Ladies PG, Tumakuru",
-      parentNote: "Exclusively for women students and working women",
+      rights: "Shri Sarva Boys & Girls PG, Tumakuru",
+      parentNote: "Accommodation for boys, girls, students, and working professionals",
     },
   },
   kn: {
@@ -391,7 +391,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       langSwitchLabel: "English",
     },
     hero: {
-      eyebrow: "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು · ಸ್ಥಾಪನೆ 2024 · ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ",
+      eyebrow: "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು · ಸ್ಥಾಪನೆ 2024 · ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ",
       ctaCall: "ಕರೆ ಮಾಡಿ 08460 204891",
       ctaWhatsapp: "ವಾಟ್ಸಾಪ್ ವಿಚಾರಣೆ",
       ctaVisit: "ಭೇಟಿ ಕಾಯ್ದಿರಿಸಿ",
@@ -399,7 +399,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       hoursBanner: "ರಾತ್ರಿ 10:00 ಗಂಟೆಯವರೆಗೆ ಪ್ರವೇಶ",
       landmarkPill: "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ, ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆ",
       buildingNote:
-        "ತುಮಕೂರಿನ ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ಸುರಕ್ಷಿತ ಹಾಗೂ ವಿಶ್ವಾಸಾರ್ಹ ವಸತಿ",
+        "ತುಮಕೂರಿನ ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ಬಾಲಕರು, ಬಾಲಕಿಯರು, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥರಿಗೆ ಸುರಕ್ಷಿತ ಹಾಗೂ ವಿಶ್ವಾಸಾರ್ಹ ವಸತಿ",
       dossierTitle: "ವಸತಿ ವಿವರ",
       dossierFloorLabel: "ಕಟ್ಟಡ",
       dossierFloorValue: "2ನೇ ಮಹಡಿ, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಕೆಫೆ ಕಟ್ಟಡ",
@@ -431,11 +431,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
         "ಸಿಂಗಲ್, ಡಬಲ್ ಮತ್ತು ತ್ರಿಬಲ್ ಶೇರಿಂಗ್ ಆಯ್ಕೆಗಳು, ₹2,000 ಠೇವಣಿ ಮತ್ತು ಊಟ/ಮೆಸ್ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದೆ.",
       roomsCta: "ಕೊಠಡಿ ವಿವರ ಮತ್ತು ನಿಯಮಗಳು",
       galleryEyebrow: "ಕಟ್ಟಡ ಮತ್ತು ಕೊಠಡಿಗಳ ನೋಟ",
-      galleryTitle: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ ಒಳನೋಟ",
+      galleryTitle: "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ ಒಳನೋಟ",
       gallerySubtitle:
         "ಕಟ್ಟಡದ ಹೊರನೋಟ, ಸುಸಜ್ಜಿತ ಶೇರಿಂಗ್ ಕೊಠಡಿಗಳು ಮತ್ತು ವಾಷಿಂಗ್ ಮಷಿನ್ ಪ್ರದೇಶದ ನಿಜವಾದ ಫೋಟೋಗಳು.",
       galleryCta: "ಸಂಪೂರ್ಣ ಗ್ಯಾಲರಿ ತೆರೆಯಿರಿ",
-      reviewsEyebrow: "ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಪೋಷಕರ ಅಭಿಪ್ರಾಯ",
+      reviewsEyebrow: "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಪೋಷಕರ ಅಭಿಪ್ರಾಯ",
       reviewsTitle: "ಮನೆಯಂತಹ ವಾತಾವರಣ, ಸುರಕ್ಷತೆ ಮತ್ತು ರುಚಿಕರ ಊಟ",
       reviewsSubtitle:
         "Google Maps ನಲ್ಲಿ ನಿವಾಸಿಗಳು ಮತ್ತು ಕುಟುಂಬದವರು ನೀಡಿದ ವಿಮರ್ಶೆಗಳು",
@@ -453,17 +453,17 @@ export const dictionaries: Record<Locale, Dictionary> = {
       distancesTodoHint:
         "ಬಸ್ ನಿಲ್ದಾಣ, ರೈಲ್ವೆ ನಿಲ್ದಾಣ ಮತ್ತು ಆಸ್ಪತ್ರೆಯ ನಿಖರ ದೂರವನ್ನು ಮಾಲೀಕರು ದೃಢೀಕರಿಸಿದ ನಂತರ ಸೇರಿಸಲಾಗುವುದು.",
       faqEyebrow: "ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು",
-      faqTitle: "ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಪೋಷಕರಿಗೆ ಸ್ಪಷ್ಟ ಮಾಹಿತಿ",
+      faqTitle: "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಪೋಷಕರಿಗೆ ಸ್ಪಷ್ಟ ಮಾಹಿತಿ",
       faqSubtitle:
         "ದೃಢೀಕೃತ ಬಾಡಿಗೆ ದರಗಳು, ₹2,000 ಠೇವಣಿ, ಊಟ/ಮೆಸ್ ಸೌಲಭ್ಯ ಮತ್ತು ರಾತ್ರಿ 10:00 ಗಂಟೆಯ ಗೇಟ್ ನಿಯಮ",
       finalCtaTitle: "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಹತ್ತಿರ ಪಿಜಿ ಹುಡುಕುತ್ತಿದ್ದೀರಾ?",
       finalCtaSubtitle:
-        "ಹಾಸಿಗೆ ಲಭ್ಯತೆ ಮತ್ತು ವಾರದ ಊಟದ ಮೆನುಗಾಗಿ ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ ಆಡಳಿತ ಮಂಡಳಿಯನ್ನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿ",
+        "ಹಾಸಿಗೆ ಲಭ್ಯತೆ ಮತ್ತು ವಾರದ ಊಟದ ಮೆನುಗಾಗಿ ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ ಆಡಳಿತ ಮಂಡಳಿಯನ್ನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿ",
     },
     rooms: {
       pageTitle: "ಕೊಠಡಿಗಳು ಮತ್ತು ತಿಂಗಳ ಬಾಡಿಗೆ",
       pageSubtitle:
-        "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ಸಿಂಗಲ್, ಡಬಲ್ ಮತ್ತು ತ್ರಿಬಲ್ ಶೇರಿಂಗ್ ಕೊಠಡಿಗಳು, ₹2,000 ಭದ್ರತಾ ಠೇವಣಿ",
+        "ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರಿಗೆ ಸಿಂಗಲ್, ಡಬಲ್ ಮತ್ತು ತ್ರಿಬಲ್ ಶೇರಿಂಗ್ ಕೊಠಡಿಗಳು, ₹2,000 ಭದ್ರತಾ ಠೇವಣಿ",
       startingBadge: "ದೃಢೀಕೃತ ದರ",
       confirmBannerTitle: "ಬಾಡಿಗೆ, ಠೇವಣಿ ಮತ್ತು ಊಟದ ಸಾರಾಂಶ",
       foodSectionTitle: "ಊಟ ಮತ್ತು ಮೆಸ್ ಸೌಲಭ್ಯ",
@@ -476,12 +476,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
       enquireBtn: "ಲಭ್ಯತೆ ವಿಚಾರಿಸಿ",
     },
     amenitiesPage: {
-      pageTitle: "ಸೌಲಭ್ಯಗಳು ಮತ್ತು ಮಹಿಳೆಯರ ಸುರಕ್ಷತೆ",
+      pageTitle: "ಸೌಲಭ್ಯಗಳು ಮತ್ತು ಪಿಜಿ ಸುರಕ್ಷತೆ",
       pageSubtitle:
         "ಸ್ವಚ್ಛತೆ, ಅನುಕೂಲ ಮತ್ತು ಪೋಷಕರ ನೆಮ್ಮದಿಗಾಗಿ ಪ್ರಚಾರ ಪೋಸ್ಟರ್‌ನಲ್ಲಿ ದೃಢೀಕರಿಸಿದ ಸೌಲಭ್ಯಗಳು",
       safetyFocusTitle: "ಸುರಕ್ಷತೆ ಮತ್ತು ಮನೆಯಂತಹ ವಾತಾವರಣ",
       safetyFocusBody:
-        "ಶ್ರೀ ಸರ್ವ ಕೇವಲ ಮಹಿಳೆಯರಿಗಾಗಿ ಮೀಸಲಾದ ಪಿಜಿ ಆಗಿದೆ. 24×7 ಸಿಸಿಟಿವಿ ಕಣ್ಗಾವಲು, ರಾತ್ರಿ 10:00 ಗಂಟೆಯ ಗೇಟ್ ಮುಚ್ಚುವ ಸಮಯ (24 ಗಂಟೆ ಪ್ರವೇಶವಿಲ್ಲ), ಅಟ್ಯಾಚ್ಡ್ ಬಾತ್‌ರೂಮ್ ಮತ್ತು 24 ಗಂಟೆ ಬಿಸಿ ನೀರಿನ ಸೌಲಭ್ಯವಿದೆ.",
+        "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ ಆಗಿದೆ. 24×7 ಸಿಸಿಟಿವಿ ಕಣ್ಗಾವಲು, ರಾತ್ರಿ 10:00 ಗಂಟೆಯ ಗೇಟ್ ಮುಚ್ಚುವ ಸಮಯ (24 ಗಂಟೆ ಪ್ರವೇಶವಿಲ್ಲ), ಅಟ್ಯಾಚ್ಡ್ ಬಾತ್‌ರೂಮ್ ಮತ್ತು 24 ಗಂಟೆ ಬಿಸಿ ನೀರಿನ ಸೌಲಭ್ಯವಿದೆ.",
       foodBannerTitle: "ಊಟ ಮತ್ತು ಮೆಸ್ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದೆ",
       foodBannerBody:
         "ಹೌದು, ಊಟ ಮತ್ತು ಮೆಸ್ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದ್ದು Google ವಿಮರ್ಶೆಗಳಲ್ಲಿ ರುಚಿಕರವಾಗಿದೆ ಎಂದು ಮೆಚ್ಚಲಾಗಿದೆ. ವಾರದ ಮೆನುವನ್ನು ವಿಚಾರಣೆಯಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಗಿ ಹಂಚಿಕೊಳ್ಳಲಾಗುತ್ತದೆ.",
@@ -527,7 +527,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       formTitle: "ಭೇಟಿ ಕಾಯ್ದಿರಿಸಿ ಅಥವಾ ಕೊಠಡಿ ವಿಚಾರಣೆ",
       formSubtitle:
         "ಸಲ್ಲಿಸಿದ ನಂತರ ನೇರವಾಗಿ ವಾಟ್ಸಾಪ್ ಸಂದೇಶ ಕಳುಹಿಸುವ ಲಿಂಕ್ ಸಿಗುತ್ತದೆ",
-      nameLabel: "ವಿದ್ಯಾರ್ಥಿನಿ ಅಥವಾ ಪೋಷಕರ ಹೆಸರು",
+      nameLabel: "ವಿದ್ಯಾರ್ಥಿ ಅಥವಾ ಪೋಷಕರ ಹೆಸರು",
       namePlaceholder: "ಪೂರ್ಣ ಹೆಸರು",
       phoneLabel: "ಮೊಬೈಲ್ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಸಂಖ್ಯೆ",
       phonePlaceholder: "10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
@@ -541,7 +541,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       moveInLabel: "ಸೇರುವ ನಿರೀಕ್ಷಿತ ದಿನಾಂಕ",
       messageLabel: "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು (ವಾರದ ಮೆನು, ಎಸಿ ಆಯ್ಕೆ, ಭೇಟಿ ಸಮಯ)",
       messagePlaceholder:
-        "ನೀವು ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ವಿದ್ಯಾರ್ಥಿನಿಯೇ ಅಥವಾ ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯೇ ಎಂದು ತಿಳಿಸಿ",
+        "ನೀವು ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ವಿದ್ಯಾರ್ಥಿಯೇ ಅಥವಾ ಉದ್ಯೋಗಸ್ಥರೇ ಎಂದು ತಿಳಿಸಿ",
       submitBtn: "ವಿಚಾರಣೆ ಸಲ್ಲಿಸಿ",
       submittingBtn: "ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ...",
       whatsappDirectBtn: "ವಾಟ್ಸಾಪ್ ಚಾಟ್ ಮಾಡಿ",
@@ -565,12 +565,12 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     footer: {
       about:
-        "2024ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಮಹಿಳೆಯರ ಪಿಜಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿಯರ ವಸತಿ ನಿಲಯ — ತುಮಕೂರಿನ ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು.",
+        "2024ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ ಮತ್ತು ವಸತಿ ನಿಲಯ — ತುಮಕೂರಿನ ಸಿದ್ದಗಂಗಾ ಬಡಾವಣೆಯಲ್ಲಿ ತುಮಕೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಎದುರು.",
       quickLinks: "ಪುಟಗಳು",
       contactTitle: "ವಿಳಾಸ ಮತ್ತು ದೂರವಾಣಿ",
       visitingHoursLabel: "ಗೇಟ್ ಪ್ರವೇಶ:",
-      rights: "ಶ್ರೀ ಸರ್ವ ಲೇಡೀಸ್ ಪಿಜಿ, ತುಮಕೂರು",
-      parentNote: "ವಿದ್ಯಾರ್ಥಿನಿಯರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ",
+      rights: "ಶ್ರೀ ಸರ್ವ ಬಾಲಕರು ಮತ್ತು ಬಾಲಕಿಯರ ಪಿಜಿ, ತುಮಕೂರು",
+      parentNote: "ಬಾಲಕರು, ಬಾಲಕಿಯರು, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥರಿಗೆ",
     },
   },
 };

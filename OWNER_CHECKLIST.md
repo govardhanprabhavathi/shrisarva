@@ -1,4 +1,4 @@
-# Shri Sarva Ladies PG — Owner Checklist (`CONFIRM` / `TODO`)
+# Shri Sarva Boys & Girls PG — Owner Checklist (`CONFIRM` / `TODO`)
 
 All business data is centralized in [`lib/site.ts`](lib/site.ts). Nothing has been invented—every unverified field is marked `CONFIRM` or `TODO`.
 

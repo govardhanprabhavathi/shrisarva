@@ -20,7 +20,7 @@ export function LocationView() {
         <div className="grid gap-6 lg:grid-cols-12">
           <div className="card-surface overflow-hidden p-2 lg:col-span-7">
             <iframe
-              title="Shri Sarva Ladies PG Map — 84P9+87 Tumkur"
+              title="Shri Sarva Boys & Girls PG Map — 84P9+87 Tumkur"
               src={site.address.mapsEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

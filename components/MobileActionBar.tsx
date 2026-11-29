@@ -59,7 +59,7 @@ export function MobileActionBar() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat on WhatsApp with Shri Sarva Ladies PG"
+        aria-label="Chat on WhatsApp with Shri Sarva Boys & Girls PG"
         className="fixed right-6 bottom-6 z-40 hidden h-11 items-center gap-2 rounded-full border border-[var(--color-border-strong)] bg-white px-4 text-sm font-medium text-[var(--color-text)] shadow-[var(--shadow-floating)] transition-colors hover:bg-[var(--color-surface-subtle)] md:inline-flex"
       >
         <span
